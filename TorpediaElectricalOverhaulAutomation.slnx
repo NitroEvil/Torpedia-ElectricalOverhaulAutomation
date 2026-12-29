@@ -1,0 +1,14 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/src/">
+    <Project Path="src/TorpediaElectricalOverhaul.Automation/TorpediaElectricalOverhaul.Automation.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/TorpediaElectricalOverhaul.InGameTests/TorpediaElectricalOverhaul.InGameTests.csproj" />
+    <Project Path="tests/TorpediaElectricalOverhaul.Automation.Tests/TorpediaElectricalOverhaul.Automation.Tests.csproj" />
+  </Folder>
+</Solution>

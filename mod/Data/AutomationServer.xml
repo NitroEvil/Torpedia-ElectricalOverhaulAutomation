@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <Texture Id="ElectricalOverhaul.AutomationServer" Path="Textures/AutomationServer.png" />
+
+    <!-- The element name binds to the mod's def class, which derives from PoweredDeviceDef. -->
+    <AutomationServer Id="ElectricalOverhaul.AutomationServer" Skill="Engineering" Tier="2" Category="Device">
+        <Exclude Rule="Block" />
+        <Exclude Rule="Devices" />
+        <Exclude Rule="Furniture" />
+        <Placement Rule="FrameBelow" />
+        <BasePowerUsage Value="5" />
+        <ActivePowerUsage Value="10" />
+        <DisplayName Value="Automation Server" />
+        <PrefabSummary>Runs the vessel's electrical automation. One serves the whole vessel. Needs power.</PrefabSummary>
+        <Sprite W="256" H="512" PixelsPerUnit="256" PivotX="0.5" PivotY="0.25" SizeX="1" SizeY="2" Layer="Devices" Order="0">
+            <TextureRef Id="ElectricalOverhaul.AutomationServer" />
+        </Sprite>
+        <PowerLights>
+            <Red X="-0.281" Y="1.344" />
+            <Green X="-0.039" Y="1.344" />
+        </PowerLights>
+        <Colliders>
+            <BoxCollider IsTrigger="true">
+                <Offset X="0" Y="0.5" />
+                <Size X="1" Y="2" />
+            </BoxCollider>
+        </Colliders>
+        <PhysicsProperties Mass="1" Displacement="1" />
+        <ResourceRequirement Quantity="4">
+            <ThingRef Id="Steel"/>
+        </ResourceRequirement>
+        <ResourceRequirement Quantity="3">
+            <ThingRef Id="Electronics"/>
+        </ResourceRequirement>
+        <ResourceRequirement Quantity="4">
+            <ThingRef Id="Wire"/>
+        </ResourceRequirement>
+        <SalvageLootTableRef Id="SalvageIronCopper" />
+        <Flammability CanBurn="true" Combustibility="0.1" AutoExtinguish="0.1" DamagePerTick="0.01"/>
+        <InteractCells>
+            <Cell X="0" Y="0" />
+        </InteractCells>
+    </AutomationServer>
+</Defs>

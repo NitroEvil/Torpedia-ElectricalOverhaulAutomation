@@ -1,0 +1,19 @@
+id = "electrical-overhaul-automation"
+name = "Electrical Overhaul - Automation"
+version = "0.1.0"
+version_message = "This is a preview. Back up your save before trying it."
+author = "NitroEvil"
+description = "The Automation Server, which runs a vessel's generators, pumps, sensors and lights by the rules set in its window."
+requires = ["electrical-overhaul >= 0.1.0"]
+assets = [
+"Data/AutomationServer.xml",
+]
+
+[torpediaml]
+# TorpediaML with mod save data.
+required_version = "0.7.0-preview.1"
+mod_version_preview = 1
+index = true
+
+[torpediaml.github]
+url = "https://github.com/NitroEvil/Torpedia-ElectricalOverhaulAutomation"
