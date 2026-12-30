@@ -36,7 +36,7 @@ changed there too.
 
 - [Electrical Overhaul](https://github.com/NitroEvil/Torpedia-ElectricalOverhaul/releases) 0.1.0 or later. The game
   does not load this mod without it.
-- The [TorpediaML](https://github.com/TorpediaML/TorpediaML) mod loader, 0.7.0-preview.1 or later. Start the game with
+- The [TorpediaML](https://github.com/TorpediaML/TorpediaML) mod loader, 0.7.0-preview.2 or later. Start the game with
   `TorpediaML.exe`. Started through `Torpedia.exe` alone, the game cannot load this mod.
 
 ## Install
